@@ -1,0 +1,27 @@
+{
+  "name": "nexstore-ecommerce",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Full-Stack E-Commerce Store with Product Management & Real-Time Order Tracking",
+  "main": "server/src/server.js",
+  "scripts": {
+    "start": "node dev.js",
+    "dev": "node dev.js",
+    "server": "node server/src/server.js",
+    "client": "npm --prefix client run dev",
+    "seed": "node server/src/data/seed.js",
+    "build": "npm --prefix client run build"
+  },
+  "keywords": [
+    "ecommerce",
+    "react",
+    "node",
+    "express",
+    "order-tracking",
+    "admin-dashboard",
+    "sqlite",
+    "mysql"
+  ],
+  "author": "Antigravity",
+  "license": "MIT"
+}
